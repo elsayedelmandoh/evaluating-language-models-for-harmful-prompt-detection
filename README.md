@@ -50,12 +50,6 @@ Visualization of model accuracy comparisons is provided through bar charts, show
 ## Contributing
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback.
 
-[![GitHub watchers](https://img.shields.io/github/watchers/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection.svg?style=social&label=Watch)](https://GitHub.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection/watchers/?WT.mc_id=academic-105485-koreyst)
-[![GitHub forks](https://img.shields.io/github/forks/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection.svg?style=social&label=Fork)](https://GitHub.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection/network/?WT.mc_id=academic-105485-koreyst)
-[![GitHub stars](https://img.shields.io/github/stars/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection.svg?style=social&label=Star)](https://GitHub.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection/stargazers/?WT.mc_id=academic-105485-koreyst)
-
 ## Author
 
-developed by
-
-* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+Elsayed Elmandoh, AI Engineer, [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
