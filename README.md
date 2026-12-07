@@ -55,6 +55,7 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 [![GitHub stars](https://img.shields.io/github/stars/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection.svg?style=social&label=Star)](https://GitHub.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection/stargazers/?WT.mc_id=academic-105485-koreyst)
 
 ## Author
-This repository is maintained by Elsayed Elmandoh, an AI Engineer. You can connect with Elsayed on [LinkedIn and Twitter/X](https://linktr.ee/elsayedelmandoh) for updates and discussions related to Machine Learning, Deep Learning, and NLP.
 
-Happy coding!
+developed by
+
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
